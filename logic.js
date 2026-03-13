@@ -36,7 +36,7 @@ boxes.forEach( (box) => {
 });
 
 const showwinner = (winner) => {
-  msgwin.innerText = `Congratulations, winner is ${winner}`;  
+  msgwin.innerText = `bhai Navaj ka time hugya ${winner}`;  
   msggcontainer.classList.remove("hide");
 }
 
@@ -54,3 +54,4 @@ const checkWinner = () => {
         }
     }
 }
+
