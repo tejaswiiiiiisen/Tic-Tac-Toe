@@ -1,0 +1,73 @@
+*{
+  padding: 0px;
+  margin: 0px;
+}
+
+body{
+   text-align: center;
+   background-color: rgb(40, 157, 143);
+}
+h1{
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgba(0, 0, 0, 0.927);
+}
+p {
+  font-size: 4rem;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #f2ff00;
+}
+.container{
+    height: 70vh;
+    /* border: solid black 1px; */
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    /* border: solid black 1px; */
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    background-color: #ffffc7;
+    box-shadow: 0  0 1rem #828238;
+    font-size: 8vmin;
+    color: rgb(255, 0, 0);
+    }
+
+    #reset-button{
+        height: 3rem;
+        width: 9rem;
+        border-radius: 10px;
+        border: none;
+        background-color: black;
+        color: white;
+        font-size: 1.2rem;
+    }
+    .hide{
+        display: none; 
+    }
+     #reset-new{
+        height: 3rem;
+        width: 9rem;
+        border-radius: 10px;
+        border: none;
+        background-color: black;
+        color: white;
+        font-size: 1.2rem;
+    }
+    .box:hover {
+    transform: scale(1.05);
+    background-color: #f9f9a0;
+}
